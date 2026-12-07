@@ -1,2 +1,17 @@
 LISEZMOI.txt
 images/LISEZMOI.txt
+
+# Fichiers temporaires LaTeX
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pdf
+*.js
+*.css
+# Source du CV (contient des coordonnées personnelles)
+*.tex

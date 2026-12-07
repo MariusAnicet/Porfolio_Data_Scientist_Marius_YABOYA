@@ -166,3 +166,13 @@
   }
   document.documentElement.classList.add("js");
 })();
+
+/* Menu des thèmes : se ferme au clic à l'extérieur ou avec Échap. */
+(function () {
+  const menu = document.querySelector("details.themes");
+  if (!menu) return;
+  document.addEventListener("click", (e) => { if (!menu.contains(e.target)) menu.open = false; });
+  menu.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { menu.open = false; menu.querySelector("summary").focus(); }
+  });
+})();
